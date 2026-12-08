@@ -1,0 +1,16 @@
+# Block ALL plaintext personal financial files from ever being uploaded to GitHub
+Asset_Dashboard_2026.html
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.json
+*.bak
+*.png
+*.jpg
+*.jpeg
+*.py
+*.ps1
+.DS_Store
+Thumbs.db
